@@ -9,7 +9,6 @@
     <script src="js/bootstrap.min.js"></script>
     <link rel="stylesheet" type="text/css" href="css/fonts.css">
 
-</head>
 <style type="text/css">
     .erp {
         display: inline-block;
@@ -361,6 +360,8 @@
         }
     }
 </style>
+    <link rel="stylesheet" href="css/simulation-responsive.css">
+</head>
 
 <body style="font-family: Ubuntu;">
     <div class="top">
@@ -385,12 +386,12 @@
             </div>
         </nav>
     </div>
-    <div class="continer-fluid">
+    <div class="container-fluid">
         <div class="straight">
             <div class="block1" style="margin-top: 9em;">
-                <div class="header1">Problem?</div><br> <br><br>
-                <label><li>Demonstrate the working of<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;data types</li></label><br>&nbsp;&nbsp;
-                <label>Choose first</label>
+                <div class="header1">Problem?</div>
+                <p>Demonstrate the working of data types</p>
+                <label for="option">Choose first</label>
                 <select class="form-control" id="option" required="required">
         <option  value="">-- Select option --</option>
       <option  value="list1">Lists</option>
@@ -407,8 +408,6 @@
                     <button class="btn btn-primary" id="btn_3">Reset</button>
                 </div>
             </div>
-        </div>
-
         <div class="block3">
             <div class="header2">Step Execute</div>
             <div class="step1" id="list" style="display:none;text-align:left;"><br><br><b>
@@ -432,8 +431,8 @@
     <td id="l7">print(list)</td>
   </tr>
 </table>
-</div>
 </b>
+                    </div>
                 <div class="step1" id="tup" style="display:none;text-align:left;"><br><br><b>
   <table>
   <tr>
@@ -455,8 +454,8 @@
     <td id="t7">print(tuple)</td>
   </tr>
 </table>
-</div>
 </b>
+                    </div>
                     <div class="step1" id="dict" style="display:none;text-align:left;"><br><br><b>
   <table>
   <tr>
@@ -478,7 +477,6 @@
     <td id="d7">print(dict)</td>
   </tr>
 </table>
-</div>
 </b>
                     </div>
                 </div>
@@ -535,6 +533,8 @@
                     </table>
                 </div>
             </div>
+        </div>
+
 
             <script src="list_tuples_dict.js"></script>
 </body>
