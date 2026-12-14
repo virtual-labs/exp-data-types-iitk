@@ -1,4 +1,4 @@
- <b>Data Types</b>
+ <b>Data Types</b><br>
                      Before starting with arrays you must know the concept of mutability.
 An object may be classified into two categories :<br>
 i. Mutable<br>
@@ -9,7 +9,7 @@ Immutable are those objects whose value can not be altered after assigning of a 
 List And Dictionary are Mutable.<br>
 Tuples are Immutable.<br><br>
 
-<b>Data Type Character</b>
+<b>Data Type Character</b><br>
 i.List Mutable<br>
 ii.Tuple Immutable<br>
 iii.Dictionary Mutable<br>
