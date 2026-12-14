@@ -13,7 +13,7 @@ Tuples are Immutable.<br><br>
 i.List Mutable<br>
 ii.Tuple Immutable<br>
 iii.Dictionary Mutable<br>
-                    <h4>LIST</h4>It is a collection of data in which date is stored in ordered form.<br>
+                    <h4>LIST</h4>It is a collection of data in which data is stored in ordered form.<br>
                     Syntax : object_name = [ elements ]<br>
                     The above mentioned syntax is of list where the elements are mentioned in square brackets.<br><br>
                     Program:<br><br>
