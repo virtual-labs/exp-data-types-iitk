@@ -11,6 +11,10 @@ btn_3 = document.getElementById("btn_3");
 //disbling the Start Button
 document.getElementById("btn_2").disabled = true;
 
+function formatListAppendValue(value) {
+  return value.replace(/\\/g, "\\\\").replace(/'/g, "\\'") + "')";
+}
+
 //Events for the Entry of the Different inputs Provided By The User
 //onclick event for Lists Button
 btn_1.onclick = function(){
@@ -24,9 +28,9 @@ btn_1.onclick = function(){
     else{
       if(option =="list1"){
         document.getElementById("list").style.display = "block";
-        document.getElementById("l2").innerHTML = input_1.value;
-        document.getElementById("l4").innerHTML = input_2.value;
-        document.getElementById("l6").innerHTML = input_3.value;
+        document.getElementById("l2").textContent = formatListAppendValue(input_1.value);
+        document.getElementById("l4").textContent = formatListAppendValue(input_2.value);
+        document.getElementById("l6").textContent = formatListAppendValue(input_3.value);
         document.getElementById("btn_1").disabled = true;
         document.getElementById("btn_2").disabled = false;
       }
