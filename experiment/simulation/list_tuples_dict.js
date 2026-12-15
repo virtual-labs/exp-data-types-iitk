@@ -11,6 +11,18 @@ btn_3 = document.getElementById("btn_3");
 //disbling the Start Button
 document.getElementById("btn_2").disabled = true;
 
+function escapePythonString(value) {
+  return value.replace(/\\/g, "\\\\").replace(/'/g, "\\'");
+}
+
+function formatListAppendValue(value) {
+  return escapePythonString(value) + "')";
+}
+
+function formatTupleConcatValue(value) {
+  return escapePythonString(value) + "',)";
+}
+
 //Events for the Entry of the Different inputs Provided By The User
 //onclick event for Lists Button
 btn_1.onclick = function(){
@@ -24,17 +36,17 @@ btn_1.onclick = function(){
     else{
       if(option =="list1"){
         document.getElementById("list").style.display = "block";
-        document.getElementById("l2").innerHTML = input_1.value;
-        document.getElementById("l4").innerHTML = input_2.value;
-        document.getElementById("l6").innerHTML = input_3.value;
+        document.getElementById("l2").textContent = formatListAppendValue(input_1.value);
+        document.getElementById("l4").textContent = formatListAppendValue(input_2.value);
+        document.getElementById("l6").textContent = formatListAppendValue(input_3.value);
         document.getElementById("btn_1").disabled = true;
         document.getElementById("btn_2").disabled = false;
       }
       else if(option =="tup1"){
         document.getElementById("tup").style.display = "block";
-        document.getElementById("t2").innerHTML = input_1.value;
-        document.getElementById("t4").innerHTML = input_2.value;
-        document.getElementById("t6").innerHTML = input_3.value;
+        document.getElementById("t2").textContent = formatTupleConcatValue(input_1.value);
+        document.getElementById("t4").textContent = formatTupleConcatValue(input_2.value);
+        document.getElementById("t6").textContent = formatTupleConcatValue(input_3.value);
         document.getElementById("btn_1").disabled = true;
         document.getElementById("btn_2").disabled = false;
       }
@@ -63,28 +75,28 @@ btn_2.onclick = function(){
     if(option =="list1"){
     if(v[i] == 1){
       document.getElementById("l0").style.color = "red";
-      document.getElementById("r0").style.display = "block";
-      document.getElementById("r0_1").style.display = "block";
+      document.getElementById("r0").style.display = "table-cell";
+      document.getElementById("r0_1").style.display = "table-cell";
       i++;
     }
     else if(v[i] == 2) {
       document.getElementById("l1").style.color = "red";
       document.getElementById("l2").style.color = "red";
-      document.getElementById("r1").style.display = "block";
+      document.getElementById("r1").style.display = "table-cell";
       document.getElementById("r1_1").innerHTML = '['+input_1.value+']';
       i++;
     }
     else if(v[i] == 3){
       document.getElementById("l3").style.color = "red";
       document.getElementById("l4").style.color = "red";
-      document.getElementById("r2").style.display = "block";
+      document.getElementById("r2").style.display = "table-cell";
       document.getElementById("r2_1").innerHTML = '['+input_1.value+','+input_2.value+']';
       i++;
     }
     else if(v[i] == 4){
       document.getElementById("l5").style.color = "red";
       document.getElementById("l6").style.color = "red";
-      document.getElementById("r3").style.display = "block";
+      document.getElementById("r3").style.display = "table-cell";
       document.getElementById("r3_1").innerHTML = '['+input_1.value+','+input_2.value+','+input_3.value+']';
       i++;
     }
@@ -100,28 +112,28 @@ btn_2.onclick = function(){
   else if(option == "tup1"){
     if(v[i] == 1){
       document.getElementById("t0").style.color = "red";
-      document.getElementById("r00").style.display = "block";
-      document.getElementById("r0_0_1").style.display = "block";
+      document.getElementById("r00").style.display = "table-cell";
+      document.getElementById("r0_0_1").style.display = "table-cell";
       i++;
     }
     else if(v[i] == 2) {
       document.getElementById("t1").style.color = "red";
       document.getElementById("t2").style.color = "red";
-      document.getElementById("r11").style.display = "block";
+      document.getElementById("r11").style.display = "table-cell";
       document.getElementById("r1_1_1").innerHTML = '('+input_1.value+')';
       i++;
     }
     else if(v[i] == 3){
       document.getElementById("t3").style.color = "red";
       document.getElementById("t4").style.color = "red";
-      document.getElementById("r22").style.display = "block";
+      document.getElementById("r22").style.display = "table-cell";
       document.getElementById("r2_2_1").innerHTML = '('+input_1.value+','+input_2.value+')';
       i++;
     }
     else if(v[i] == 4){
       document.getElementById("t5").style.color = "red";
       document.getElementById("t6").style.color = "red";
-      document.getElementById("r33").style.display = "block";
+      document.getElementById("r33").style.display = "table-cell";
       document.getElementById("r3_3_1").innerHTML = '('+input_1.value+','+input_2.value+','+input_3.value+')';
       i++;
     }
@@ -137,28 +149,28 @@ btn_2.onclick = function(){
   else if(option == "dict1"){
     if(v[i] == 1){
       document.getElementById("d0").style.color = "red";
-      document.getElementById("r000").style.display = "block";
-      document.getElementById("r0_0_0_1").style.display = "block";
+      document.getElementById("r000").style.display = "table-cell";
+      document.getElementById("r0_0_0_1").style.display = "table-cell";
       i++;
     }
     else if(v[i] == 2) {
       document.getElementById("d1").style.color = "red";
       document.getElementById("d2").style.color = "red";
-      document.getElementById("r111").style.display = "block";
+      document.getElementById("r111").style.display = "table-cell";
       document.getElementById("r1_1_1_1").innerHTML = '{ 0 : '+input_1.value+' }';
       i++;
     }
     else if(v[i] == 3){
       document.getElementById("d3").style.color = "red";
       document.getElementById("d4").style.color = "red";
-      document.getElementById("r222").style.display = "block";
+      document.getElementById("r222").style.display = "table-cell";
       document.getElementById("r2_2_2_1").innerHTML = '{ 0 : '+input_1.value+', 1 : '+input_2.value+' }';
       i++;
     }
     else if(v[i] == 4){
       document.getElementById("d5").style.color = "red";
       document.getElementById("d6").style.color = "red";
-      document.getElementById("r333").style.display = "block";
+      document.getElementById("r333").style.display = "table-cell";
       document.getElementById("r3_3_3_1").innerHTML = '{ 0 : '+input_1.value+', 1 : '+input_2.value+', 2 : '+input_3.value+' }';
       i++;
     }

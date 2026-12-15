@@ -1,4 +1,4 @@
- <h3>Data Types</h3>
+ <b>Data Types</b><br>
                      Before starting with arrays you must know the concept of mutability.
 An object may be classified into two categories :<br>
 i. Mutable<br>
@@ -9,11 +9,11 @@ Immutable are those objects whose value can not be altered after assigning of a 
 List And Dictionary are Mutable.<br>
 Tuples are Immutable.<br><br>
 
-<h3>Data Type Character</h3>
+<b>Data Type Character</b><br>
 i.List Mutable<br>
 ii.Tuple Immutable<br>
 iii.Dictionary Mutable<br>
-                    <h4>LIST</h4>It is a collection of data in which date is stored in ordered form.<br>
+                    <h4>List</h4>It is a collection of data in which data is stored in ordered form.<br>
                     Syntax : object_name = [ elements ]<br>
                     The above mentioned syntax is of list where the elements are mentioned in square brackets.<br><br>
                     Program:<br><br>
