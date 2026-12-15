@@ -11,8 +11,16 @@ btn_3 = document.getElementById("btn_3");
 //disbling the Start Button
 document.getElementById("btn_2").disabled = true;
 
+function escapePythonString(value) {
+  return value.replace(/\\/g, "\\\\").replace(/'/g, "\\'");
+}
+
 function formatListAppendValue(value) {
-  return value.replace(/\\/g, "\\\\").replace(/'/g, "\\'") + "')";
+  return escapePythonString(value) + "')";
+}
+
+function formatTupleConcatValue(value) {
+  return escapePythonString(value) + "',)";
 }
 
 //Events for the Entry of the Different inputs Provided By The User
@@ -36,9 +44,9 @@ btn_1.onclick = function(){
       }
       else if(option =="tup1"){
         document.getElementById("tup").style.display = "block";
-        document.getElementById("t2").innerHTML = input_1.value;
-        document.getElementById("t4").innerHTML = input_2.value;
-        document.getElementById("t6").innerHTML = input_3.value;
+        document.getElementById("t2").textContent = formatTupleConcatValue(input_1.value);
+        document.getElementById("t4").textContent = formatTupleConcatValue(input_2.value);
+        document.getElementById("t6").textContent = formatTupleConcatValue(input_3.value);
         document.getElementById("btn_1").disabled = true;
         document.getElementById("btn_2").disabled = false;
       }

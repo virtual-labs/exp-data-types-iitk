@@ -166,7 +166,8 @@ body .container-fluid {
     word-break: break-word;
 }
 
-#list td {
+#list td,
+#tup td {
     padding-right: 0;
     padding-left: 0;
 }
