@@ -125,7 +125,7 @@ body .container-fluid {
 }
 
 .block1 #option {
-    width: 100%;
+    width: 100% !important;
     max-width: 100%;
     margin: .55rem 0 0 !important;
 }
